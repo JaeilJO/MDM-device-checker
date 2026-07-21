@@ -1,0 +1,17 @@
+.env
+.env.local
+*.pem
+*.key
+
+node_modules/
+
+dist/
+build/
+*.tsbuildinfo
+
+*.log
+npm-debug.log*
+
+.vscode/
+.idea/
+.DS_Store
